@@ -1,65 +1,116 @@
-import Image from "next/image";
-
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
+    <main>
+      {/* Hero Section */}
+      <section className="bg-gradient-to-r from-blue-600 to-purple-600 text-white min-h-screen flex items-center">
+        <div className="max-w-6xl mx-auto px-6">
+          <h1 className="text-6xl font-bold mb-6">
+            NayePankh AI Career Assistant
           </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+
+          <p className="text-xl max-w-2xl mb-8">
+            Empowering students through Artificial Intelligence,
+            career guidance, skill development, and personalized
+            learning pathways.
+          </p>
+
+          <a
+            href="/career-advisor"
+            className="bg-white text-blue-700 px-8 py-4 rounded-lg font-semibold"
+          >
+            Try AI Career Advisor
+          </a>
+          <a
+            href="/career-advisor"
+            className="bg-yellow-400 text-black px-8 py-4 rounded-lg font-semibold ml-4"
+          >
+            Launch AI Assistant
+          </a>
+        </div>
+      </section>
+
+      {/* About */}
+      <section className="py-20 bg-white">
+        <div className="max-w-6xl mx-auto px-6">
+          <h2 className="text-4xl font-bold mb-6 text-black">
+            About NayePankh Foundation
+          </h2>
+
+          <p className="text-lg text-gray-700">
+            NayePankh Foundation is dedicated to empowering
+            students and communities through education,
+            innovation, skill development, and social impact.
+            This AI-powered platform helps students explore
+            careers, improve skills, and prepare for the future.
           </p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </section>
+
+      {/* Features */}
+      <section className="py-20 bg-gray-100">
+        <div className="max-w-6xl mx-auto px-6">
+          <h2 className="text-4xl font-bold text-center mb-12 text-black">
+            AI-Powered Features
+          </h2>
+
+          <div className="grid md:grid-cols-3 gap-8">
+            <div className="bg-white p-6 rounded-xl shadow">
+              <h3 className="text-xl font-bold mb-3 text-black">
+                Career Guidance
+              </h3>
+
+              <p className="text-gray-600">
+                Receive personalized career recommendations
+                based on your interests and goals.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-xl shadow">
+              <h3 className="text-xl font-bold mb-3 text-black">
+                Skill Recommendations
+              </h3>
+
+              <p className="text-gray-600">
+                Discover the skills needed for future-ready
+                careers and industries.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-xl shadow">
+              <h3 className="text-xl font-bold mb-3 text-black">
+                Resume Assistance
+              </h3>
+
+              <p className="text-gray-600">
+                Get AI-generated suggestions to strengthen your
+                resume and professional profile.
+              </p>
+            </div>
+          </div>
         </div>
-      </main>
-    </div>
+      </section>
+
+      {/* Stats */}
+      <section className="py-20 bg-blue-600 text-white">
+        <div className="max-w-6xl mx-auto px-6">
+          <div className="grid md:grid-cols-3 text-center gap-8">
+            <div>
+              <h3 className="text-5xl font-bold">5000+</h3>
+              <p>Students Impacted</p>
+            </div>
+
+            <div>
+              <h3 className="text-5xl font-bold">120+</h3>
+              <p>Career Paths</p>
+            </div>
+
+            <div>
+              <h3 className="text-5xl font-bold">10000+</h3>
+              <p>AI Recommendations</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
   );
 }
